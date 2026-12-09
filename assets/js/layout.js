@@ -30,7 +30,7 @@
         { label: "Roster", href: "/roster" },
         { label: "Competitions", href: "/competitions" },
         { label: "History", href: "/history" },
-        { label: "Comp/Workshop", href: "/comp" }
+        { label: "Comp/Workshop", href: "/comp", hidden: true }
       ]
     },
     { label: "Calendar", href: "/calendar", id: "lnkCalendar" },
