@@ -15,6 +15,18 @@ Follow these steps to download the content in this repository for local developm
     * Start a local web server to browse the site's contents based on your local copy of the site's files.  For example, to start a python-based server, from the command line execute: `python -m http.server 8000`
     * Then in a browser, navigate to http://localhost:8000.
 
+## Shared Header, Navigation and Footer
+
+The top bar, header/navigation menu and footer are shared by every page and live in one file: `assets/js/layout.js`. Edit the `MENU` list there to add, remove, rename or hide menu items; the change applies to all pages. Each page includes the shared markup with:
+
+```html
+<script src="/assets/js/layout.js" data-part="header"></script>
+...
+<script src="/assets/js/layout.js" data-part="footer"></script>
+```
+
+The current page's menu item is highlighted automatically based on the URL. (The `comp/reg` registration app is separate and does not use the shared layout.)
+
 ## Deploying to Production
 
 As of early 2022, the static site is deployed on [Render.com](https://render.com).  The Render.com GitHub app is installed and configured against this repository such that whenever any change makes it to the "main" branch, Render.com will auto-deploy the change.  This auto-deployment behavior and other Production server settings can be changed by logging in to [Render.com](https://render.com) using the credentials maintained by the band (contact the president, or another officer for details).
