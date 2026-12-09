@@ -34,6 +34,7 @@
       ]
     },
     { label: "Calendar", href: "/calendar", id: "lnkCalendar" },
+    { label: "Donate", href: "/donate", id: "lnkDonate" },
     { label: "Contact", href: "/contact", id: "lnkContact" }
     // { label: "Log In", href: "/login", id: "lnkLogIn", hidden: true }
   ];
