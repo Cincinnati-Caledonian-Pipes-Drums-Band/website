@@ -56,7 +56,8 @@
   function isActive(item) {
     if (item.children) {
       for (var i = 0; i < item.children.length; i++) {
-        if (!item.children[i].hidden && isActive(item.children[i])) return true;
+        // Hidden items still count, so e.g. /comp keeps "About" highlighted.
+        if (isActive(item.children[i])) return true;
       }
       return false;
     }
